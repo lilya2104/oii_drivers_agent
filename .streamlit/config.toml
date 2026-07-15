@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#007BFF"        # основной цвет для кнопок и активных элементов
+backgroundColor = "#FFFFFF"     # цвет фона страницы
+secondaryBackgroundColor = "#F0F2F6"  # цвет фона для контейнеров
+textColor = "#31333F"           # цвет текста
+font = "sans serif"
